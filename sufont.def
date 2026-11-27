@@ -1,0 +1,12 @@
+[FNT v2]
+fntversion = 2,00
+name = "Poppins Bold"
+author = "The Poppins Project Authors (SIL OFL 1.1)"
+
+[Def]
+Type = truetype
+Size = 0,17
+Spacing = 0,0
+Offset = 0,0
+File = Poppins-Bold.ttf
+Blend = 1
